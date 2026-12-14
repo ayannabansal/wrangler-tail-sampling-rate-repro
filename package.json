@@ -1,0 +1,6 @@
+{
+  "name": "wrangler-tail-sampling-rate-repro",
+  "private": true,
+  "type": "module",
+  "scripts": { "repro": "node repro.ts" }
+}
